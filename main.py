@@ -4,8 +4,8 @@ import os
 import sys
 
 line = (
-    "Plan B-olph: the reindeer on standby, ready to fly the sleigh "
-    "the night Rudolph's nose takes a personal day."
+    "Meet Bench-olph: the backup reindeer one red nose away from "
+    "the starting lineup."
 )
 
 out_dir = "/output"
